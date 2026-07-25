@@ -1,0 +1,6 @@
+{
+  "name": "StrideX",
+  "description": "StrideX premium footwear product website featuring collections, testimonials, blog, and contact info.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

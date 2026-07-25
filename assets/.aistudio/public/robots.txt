@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+sitemap:https://fashion-tawny-ten.vercel.app/sitemap.xml
